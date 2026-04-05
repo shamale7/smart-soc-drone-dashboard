@@ -1,0 +1,3 @@
+
+cd drone-dashboard
+npm run dev
